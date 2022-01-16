@@ -22,22 +22,19 @@ A continuación, se listan las características implementadas:
 </ul>
 <li>Nivel hasta 9 puntos:</li>
 <ul>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
-<li></li>
+<li>Microservicio avanzado:</li>
+<ul>
+<li>Implementar un frontend con rutas y navegación.</li>
+<li>Uso del patrón materialized view para mantener internamente el estado de otros microservicios.</li>
+<li>Tener el APIREST documentado con swagger.</li>
+<li>Implementación de un mecanismo de autenticación basado en JWT o equivalente.</li>
+<li>Utilizar algún otro tipo de almacenamiento de datos en cloud como Amazon S3.</li>
+</ul>
+<li>­Aplicación basada en microservicios:</li>
+<ul>
+<li>Interacción completa entre todos los microservicios de la aplicación integrando información.</li>
+<li>Tener un front end común que integre los front  ends de  cada  uno  de  los microservicios. Cada pareja debe ocuparse, al menos, de la parte específica de su microservicio en el front end común.</li>
+<li>Hacer uso de un sistema de comunicación asíncrono mediante un sistema de cola de mensajes para todos los microservicios. Si no es para todos, debe justificarse de forma razonada.</li>
+<li>Implementación de un mecanismo de autenticación homogéneo para todos los microservicios.</li>
 </ul>
 </ul> 
-­* * Microservicio avanzado:
-­* * *Implementar un frontend con rutas y navegación.
-­­* * *Uso del patrón materialized view para mantener internamente el estado de otros microservicios.
-­­* * *Tener el APIREST documentado con swagger.
-­­* * *Implementación de un mecanismo de autenticación basado en JWT o equivalente.
-­­* * *Utilizar algún otro tipo de almacenamiento de datos en cloud como Amazon S3.
-­­* * Aplicación basada en microservicios:
-­­* * *Interacción completa entre todos los microservicios de la aplicación integrando información.
-­­* * *Tener un front end común que integre los front  ends de  cada  uno  de  los microservicios. Cada pareja debe ocuparse, al menos, de la parte específica de su microservicio en el front end común.
-­­* * *Hacer uso de un sistema de comunicación asíncrono mediante un sistema de cola de mensajes para todos los microservicios. Si no es para todos, debe justificarse de forma razonada.
-­­* * *Implementación de un mecanismo de autenticación homogéneo para todos los microservicios.
